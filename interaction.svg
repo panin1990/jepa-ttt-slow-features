@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480">
+<rect width="920" height="480" fill="#f7fafc"/>
+<g font-family="Arial,sans-serif" fill="#142b40" font-size="16">
+<text x="30" y="36" font-size="22" font-weight="bold">Change in the SFA advantage over L2 after adaptation</text>
+<text x="30" y="64">TwoRoom · CEM 300 × 30 · experience collected with L2 · percentage points</text>
+<path d="M250 98v308" stroke="#cbd5df"/><text x="250" y="91" text-anchor="middle">0</text>
+<path d="M390 98v308" stroke="#cbd5df"/><text x="390" y="91" text-anchor="middle">20</text>
+<path d="M530 98v308" stroke="#cbd5df"/><text x="530" y="91" text-anchor="middle">40</text>
+<path d="M670 98v308" stroke="#cbd5df"/><text x="670" y="91" text-anchor="middle">60</text>
+<path d="M810 98v308" stroke="#cbd5df"/><text x="810" y="91" text-anchor="middle">80</text>
+<text x="30" y="136" font-weight="bold">SADL 3072</text>
+<text x="175" y="121" fill="#006c70">×0.7</text><path d="M444.140625 116H578.125" stroke="#006c70" stroke-width="4"/><circle cx="513.4114583333334" cy="116" r="7" fill="#006c70"/><text x="594.125" y="121">+37.63</text>
+<text x="175" y="151" fill="#754c99">×1.0</text><path d="M374.8697916666667 146H518.8802083333334" stroke="#754c99" stroke-width="4"/><circle cx="443.2291666666667" cy="146" r="7" fill="#754c99"/><text x="534.8802083333334" y="151">+27.60</text>
+<text x="30" y="214" font-weight="bold">SADL 3073</text>
+<text x="175" y="199" fill="#006c70">×0.7</text><path d="M353.90625 194H425.9114583333333" stroke="#006c70" stroke-width="4"/><circle cx="389.453125" cy="194" r="7" fill="#006c70"/><text x="441.9114583333333" y="199">+19.92</text>
+<text x="175" y="229" fill="#754c99">×1.0</text><path d="M287.3697916666667 224H403.125" stroke="#754c99" stroke-width="4"/><circle cx="345.703125" cy="224" r="7" fill="#754c99"/><text x="419.125" y="229">+13.67</text>
+<text x="30" y="292" font-weight="bold">SADL 3074</text>
+<text x="175" y="277" fill="#006c70">×0.7</text><path d="M487.890625 272H682.03125" stroke="#006c70" stroke-width="4"/><circle cx="593.6197916666666" cy="272" r="7" fill="#006c70"/><text x="698.03125" y="277">+49.09</text>
+<text x="175" y="307" fill="#754c99">×1.0</text><path d="M431.3802083333333 302H507.03125" stroke="#754c99" stroke-width="4"/><circle cx="468.75" cy="302" r="7" fill="#754c99"/><text x="523.03125" y="307">+31.25</text>
+<text x="30" y="370" font-weight="bold">Original LeWM</text>
+<text x="175" y="355" fill="#006c70">×0.7</text><path d="M677.4739583333334 350H785.9375" stroke="#006c70" stroke-width="4"/><circle cx="732.1614583333333" cy="350" r="7" fill="#006c70"/><text x="801.9375" y="355">+68.88</text>
+<text x="175" y="385" fill="#754c99">×1.0</text><path d="M440.4947916666667 380H487.890625" stroke="#754c99" stroke-width="4"/><circle cx="461.4583333333333" cy="380" r="7" fill="#754c99"/><text x="503.890625" y="385">+30.21</text>
+<text x="30" y="438" font-size="15">×0.7 = weakened movement · ×1.0 = standard movement · 12 paired streams per row</text><text x="30" y="462" font-size="15">Stream bootstrap: 95% for SADL 3073 ×0.7; Bonferroni-adjusted for the other seven comparisons.</text></g></svg>
