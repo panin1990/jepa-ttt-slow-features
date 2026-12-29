@@ -1,5 +1,7 @@
 # TwoRoom adaptation: design, controls and data dictionary
 
+This describes the December 26 experiments. For corrected Original LeWM action scaling and matched offline training, see the [December 29 follow-up](followup/).
+
 This is an English summary prepared after the runs. The design and staging rule were fixed locally on 25 December 2026, after exploratory 64-plan work on 3073 and before the main CEM results. They were not publicly preregistered.
 
 ## Design

@@ -1,6 +1,14 @@
 # Does adaptation change the value of slow-feature planning?
 
-[Alexander Panin](https://orcid.org/0009-0003-3750-5870) · 26 December 2026 · TwoRoom experimental report · Not peer reviewed
+[Alexander Panin](https://orcid.org/0009-0003-3750-5870) · Updated 29 December 2026 · TwoRoom experimental report · Not peer reviewed
+
+## [December 29: corrected results and offline control](followup/)
+
+**Please use the corrected Original LeWM estimates.** At normal movement strength, training-set action normalization raised baseline SFA success from 55.34% to 75.13%. The increase in the SFA advantage over L2 after adaptation was **10.81 pp, not 30.21 pp**. At reduced strength it was **63.67 pp, not 68.88 pp**. SADL used separate statistics. The original report is preserved below for comparison.
+
+With the same number of optimizer updates, adaptation on new experience beat further training on archived trajectories under SFA by 16.02–59.64 pp across eight conditions. This does not isolate update timing from the data distribution. [Tables and limitations](followup/) · [Paired outcomes](followup/outcomes.csv) · [Full results](followup/results.csv) · [CPU analysis](followup/analyze.py)
+
+## December 26: original study (previous LeWM normalization)
 
 **A planner can collect experience using only latent L2, yet show a much larger gain from adaptation when evaluated with a slow-feature distance (SFA).** On distant TwoRoom goals, the SFA advantage over L2 grew after adaptation for all four checkpoints at both movement strengths. L2 rarely solved these tasks even before adaptation, so the result does not establish a unique advantage over other effective metrics.
 
@@ -12,7 +20,9 @@ An [earlier technical note](https://doi.org/10.5281/zenodo.25505781) studied a f
 
 [Correction study: methods, results and data](correction/)
 
-## 2 · Same adapted weights, different scoring rules
+## 2 · Same adapted weights, different scoring rules (historical)
+
+> The two Original LeWM rows in this plot and table use the previous scaling. See [corrected counts and paired controls](followup/) for current estimates.
 
 The second study **does not use the fixed correction**. We adapted a copy of each checkpoint over 64 episodes, using L2 alone to select actions. We then tested the same updated weights with two ways of scoring plans: squared Euclidean distance to the goal in latent space (L2), or a distance that gives more weight to slowly varying directions (SFA). The same comparison was made before any updates. Evaluation did not update weights.
 
